@@ -1949,14 +1949,14 @@ h3,
 
 .back-home {
   position: absolute;
-  top: 24px;
+  /* top: 24px; */
   left: 24px;
   display: inline-flex;
   align-items: center;
   gap: 8px;
   margin: 0;
-  color: var(--pub-muted);
-  font-size: .82rem;
+  color: var(--gold);
+  font-size: .70rem;
   font-weight: 500;
   text-decoration: none;
   transition: color .2s ease;
@@ -1964,7 +1964,7 @@ h3,
 
 .back-home:hover,
 .back-home:focus-visible {
-  color: var(--pub-text);
+  color: white;
 }
 
 .back-home:focus-visible {
